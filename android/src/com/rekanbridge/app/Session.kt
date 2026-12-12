@@ -75,9 +75,9 @@ object Session {
 /** Package blocklist & sensitive-action keywords (PROTOCOL.md, security section). */
 object Guard {
     private val BLOCK_SUBSTRINGS = listOf(
-        "bca", "bri", "mandiri", "bni", "btn", "cimb", "danamon", "permata",
+        "bca", "bri", "bsi", "bsm", "byond", "mandiri", "bni", "btn", "cimb", "danamon", "permata",
         "ovo", "dana", "gopay", "gojek", "shopeepay", "linkaja", "jenius",
-        "blu", "seabank", "jago", "neo", "flip"
+        "blu", "seabank", "jago", "neo", "flip", "kredivo", "finaccel", "akulaku", "silvrr"
     )
 
     // Detection list matched against other apps' on-screen text, so it is
