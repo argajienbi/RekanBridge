@@ -12,6 +12,11 @@ Cloudflare Workers (free tier). Commands and results are encrypted
 end-to-end with AES-256-GCM between the CLI and the phone, so the relay only
 ever sees ciphertext.
 
+<p align="center">
+  <img src="docs/images/app-status.jpg" alt="RekanBridge app status screen" width="300">
+  <img src="docs/images/control-pill.jpg" alt="Muse is controlling pill with Stop button" width="300">
+</p>
+
 ```
 +-------------------+        +-------------------------+        +-------------------+
 |  Agent / CLI      |        |  Relay (your Cloudflare |        |  Android app      |
