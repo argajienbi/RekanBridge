@@ -484,3 +484,7 @@ built for, but nothing in the protocol is Claude-specific.
 **What does it cost to run?**
 The relay fits in Cloudflare's free Workers tier for personal use. There is
 no other server. OCR runs on-device with a bundled model (no per-call API).
+
+## License
+
+[MIT](LICENSE)
