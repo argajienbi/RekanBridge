@@ -1,0 +1,50 @@
+# Secrets — never commit
+.pairing.json
+.pairing-sim.json
+*.jks
+*.keystore
+keystore.properties
+.env
+.env.*
+
+# Build output
+android/build/
+*.apk
+*.aab
+*.log
+
+# Downloaded binary dependencies (fetched by the build script, see README)
+android/libs/
+
+# Local tooling state
+cli/.venv/
+__pycache__/
+*.pyc
+relay/.wrangler/
+node_modules/
+
+# Local screenshots and trajectories
+shots/
+*.trajectory.json
+traj.json
+
+# Internal Indonesian reports and notes (kept locally, not published)
+LAPORAN-*.md
+docs/ANALISIS-*.md
+docs/AUDIT-*.txt
+docs/BUKTI-*.txt
+docs/LAPORAN-*.md
+docs/PROTOCOL.md
+docs/PROTOCOL-V2.md
+docs/PROTOCOL-V3.md
+docs/RISET-*.md
+docs/UKUR-*.txt
+docs/WAVELET-*.md
+relay/BUKTI-*.txt
+relay/UKUR-*.txt
+programs/
+
+# OS/editor noise
+.DS_Store
+.idea/
+*.iml

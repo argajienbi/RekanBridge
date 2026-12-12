@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">RekanBridge</string>
+    <string name="a11y_label">RekanBridge</string>
+    <string name="a11y_desc">Lets Muse read the screen and tap on your behalf, with your permission, while a control session is active. You can stop the session at any time from the notification, the overlay, or the RekanBridge app.</string>
+</resources>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Two connected nodes: a bridge between the phone and Muse. -->
+    <path
+        android:pathData="M34,54 L74,54"
+        android:strokeColor="#2DBE9B"
+        android:strokeWidth="5"
+        android:strokeLineCap="round" />
+    <path
+        android:pathData="M34,54 m-11,0 a11,11 0 1,0 22,0 a11,11 0 1,0 -22,0"
+        android:fillColor="#2DBE9B" />
+    <path
+        android:pathData="M74,54 m-11,0 a11,11 0 1,0 22,0 a11,11 0 1,0 -22,0"
+        android:strokeColor="#ECEFF1"
+        android:strokeWidth="5"
+        android:fillColor="#00000000" />
+</vector>
